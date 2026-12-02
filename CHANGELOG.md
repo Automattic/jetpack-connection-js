@@ -10,6 +10,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Safe Mode: Say that the site is no longer in Safe Mode when an admin chooses to stay in Safe Mode after it ended.
 - Tell a firewall or security plugin's block page apart from extra output when a request to the site fails, instead of suggesting to deactivate plugins.
 
 ## [2.21.1] - 2026-12-01
