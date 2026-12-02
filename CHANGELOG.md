@@ -9,6 +9,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Fixed
+- Tell a firewall or security plugin's block page apart from extra output when a request to the site fails, instead of suggesting to deactivate plugins.
+
 ## [2.21.1] - 2026-12-01
 ### Changed
 - Update dependencies.
