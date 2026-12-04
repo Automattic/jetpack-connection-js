@@ -9,6 +9,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Deprecated
+- ManageConnectionDialog: Deprecate the `connectedUser` prop; the dialog reads the viewer from the connection store.
+
 ### Fixed
 - Ownership transfer: Show the right copy to an administrator who is not the connection owner, including one who transfers ownership to themselves.
 - Safe Mode: Say that the site is no longer in Safe Mode when an admin chooses to stay in Safe Mode after it ended.
