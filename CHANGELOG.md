@@ -10,6 +10,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Ownership transfer: Show the right copy to an administrator who is not the connection owner, including one who transfers ownership to themselves.
 - Safe Mode: Say that the site is no longer in Safe Mode when an admin chooses to stay in Safe Mode after it ended.
 - Tell a firewall or security plugin's block page apart from extra output when a request to the site fails, instead of suggesting to deactivate plugins.
 
