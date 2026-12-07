@@ -9,6 +9,9 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Add jetpack_ai_hub_mcp, jetpack_ai_hub_notice_user, jetpack_ai_hub_notice_site and jetpack_ai_hub_notice_reconnect to CONNECTION_FROM.
 
+### Fixed
+- Checkout workflow: Stop the purchase button staying busy when a product availability check throws instead of rejecting.
+
 ## [2.21.2] - 2026-12-04
 ### Changed
 - Update package dependencies. [#55619] [#55621]
