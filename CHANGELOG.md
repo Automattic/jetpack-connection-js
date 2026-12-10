@@ -2,15 +2,12 @@
 
 ### This is a list detailing changes for the Jetpack RNA Connection Component releases.
 
-## [2.22.0-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [2.22.0] - 2026-12-10
 ### Added
-- Add jetpack_protect_dashboard_monitor to CONNECTION_FROM.
+- Add jetpack_protect_dashboard_monitor to CONNECTION_FROM. [#55797]
 
 ### Removed
-- Remove the deprecated `runConnectionHealthCheck` action.
+- Remove the deprecated `runConnectionHealthCheck` action. [#55555]
 
 ## [2.21.3] - 2026-12-07
 ### Added
@@ -1678,7 +1675,7 @@ This is an alpha version! The changes listed here are not final.
 - `Main` and `ConnectUser` components added.
 - `JetpackRestApiClient` API client added.
 
-[2.22.0-alpha]: https://github.com/Automattic/jetpack-connection-js/compare/v2.21.3...v2.22.0-alpha
+[2.22.0]: https://github.com/Automattic/jetpack-connection-js/compare/v2.21.3...v2.22.0
 [2.21.3]: https://github.com/Automattic/jetpack-connection-js/compare/v2.21.2...v2.21.3
 [2.21.2]: https://github.com/Automattic/jetpack-connection-js/compare/v2.21.1...v2.21.2
 [2.21.1]: https://github.com/Automattic/jetpack-connection-js/compare/v2.21.0...v2.21.1
