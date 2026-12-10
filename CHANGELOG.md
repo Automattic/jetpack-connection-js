@@ -6,6 +6,9 @@
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Add jetpack_protect_dashboard_monitor to CONNECTION_FROM.
+
 ### Removed
 - Remove the deprecated `runConnectionHealthCheck` action.
 
