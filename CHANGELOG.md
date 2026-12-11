@@ -2,6 +2,13 @@
 
 ### This is a list detailing changes for the Jetpack RNA Connection Component releases.
 
+## [2.23.0-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Manage connection dialog: Offer the ownership transfer to any connected administrator the site allows, not only the owner.
+
 ## [2.22.2] - 2026-12-10
 ### Changed
 - Update dependencies.
@@ -1683,6 +1690,7 @@
 - `Main` and `ConnectUser` components added.
 - `JetpackRestApiClient` API client added.
 
+[2.23.0-alpha]: https://github.com/Automattic/jetpack-connection-js/compare/v2.22.2...v2.23.0-alpha
 [2.22.2]: https://github.com/Automattic/jetpack-connection-js/compare/v2.22.1...v2.22.2
 [2.22.1]: https://github.com/Automattic/jetpack-connection-js/compare/v2.22.0...v2.22.1
 [2.22.0]: https://github.com/Automattic/jetpack-connection-js/compare/v2.21.3...v2.22.0
