@@ -37,7 +37,7 @@
 	"dependencies": {
 		"@automattic/jetpack-analytics": "^1.0.18",
 		"@automattic/jetpack-api": "^2.2.7",
-		"@automattic/jetpack-components": "^9.0.2",
+		"@automattic/jetpack-components": "^9.0.3-alpha",
 		"@automattic/jetpack-config": "^1.1.2",
 		"@automattic/jetpack-script-data": "^0.7.1",
 		"@wordpress/base-styles": "15.0.0",
