@@ -6,6 +6,9 @@
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Track site registration and connection hand-off failures by page, placement and error code.
+
 ### Changed
 - Manage connection dialog: Offer the ownership transfer to any connected administrator the site allows, not only the owner.
 
