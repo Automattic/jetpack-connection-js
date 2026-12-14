@@ -7,6 +7,7 @@
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Add a connection entry-point name for the newsletter Email Design screen.
 - Track site registration and connection hand-off failures by page, placement and error code.
 
 ### Changed
