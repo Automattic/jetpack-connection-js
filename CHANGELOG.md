@@ -14,6 +14,9 @@ This is an alpha version! The changes listed here are not final.
 - Manage connection dialog: Offer the ownership transfer to any connected administrator the site allows, not only the owner.
 - Update package dependencies.
 
+### Fixed
+- Pricing: Show the introductory period and renewal price when connecting a site.
+
 ## [2.22.2] - 2026-12-10
 ### Changed
 - Update dependencies.
