@@ -2,20 +2,17 @@
 
 ### This is a list detailing changes for the Jetpack RNA Connection Component releases.
 
-## [2.23.0-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [2.23.0] - 2026-12-16
 ### Added
-- Add a connection entry-point name for the newsletter Email Design screen.
-- Track site registration and connection hand-off failures by page, placement and error code.
+- Add a connection entry-point name for the newsletter Email Design screen. [#56167]
+- Track site registration and connection hand-off failures by page, placement and error code. [#55653]
 
 ### Changed
-- Manage connection dialog: Offer the ownership transfer to any connected administrator the site allows, not only the owner.
-- Update package dependencies.
+- Manage connection dialog: Offer the ownership transfer to any connected administrator the site allows, not only the owner. [#55900]
+- Update package dependencies. [#55217]
 
 ### Fixed
-- Pricing: Show the introductory period and renewal price when connecting a site.
+- Pricing: Show the introductory period and renewal price when connecting a site. [#56253]
 
 ## [2.22.2] - 2026-12-10
 ### Changed
@@ -1698,7 +1695,7 @@ This is an alpha version! The changes listed here are not final.
 - `Main` and `ConnectUser` components added.
 - `JetpackRestApiClient` API client added.
 
-[2.23.0-alpha]: https://github.com/Automattic/jetpack-connection-js/compare/v2.22.2...v2.23.0-alpha
+[2.23.0]: https://github.com/Automattic/jetpack-connection-js/compare/v2.22.2...v2.23.0
 [2.22.2]: https://github.com/Automattic/jetpack-connection-js/compare/v2.22.1...v2.22.2
 [2.22.1]: https://github.com/Automattic/jetpack-connection-js/compare/v2.22.0...v2.22.1
 [2.22.0]: https://github.com/Automattic/jetpack-connection-js/compare/v2.21.3...v2.22.0
