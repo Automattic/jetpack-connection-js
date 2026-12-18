@@ -7,6 +7,7 @@
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Add a disconnectSite store action that records a site disconnect in the connection store, and use it in DisconnectDialog.
 - Add product_card, onboarding, product_interstitial and connection_screen placements for registration failure events, and pass the tracking options through ConnectScreen.
 - Product checkout: Let callers set where checkout's Back button goes.
 
