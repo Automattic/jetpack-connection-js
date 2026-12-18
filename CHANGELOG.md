@@ -7,6 +7,7 @@
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Add product_card, onboarding, product_interstitial and connection_screen placements for registration failure events, and pass the tracking options through ConnectScreen.
 - Product checkout: Let callers set where checkout's Back button goes.
 
 ## [2.23.2] - 2026-12-17
