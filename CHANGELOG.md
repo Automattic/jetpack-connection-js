@@ -2,14 +2,11 @@
 
 ### This is a list detailing changes for the Jetpack RNA Connection Component releases.
 
-## [2.24.0-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [2.24.0] - 2026-12-21
 ### Added
-- Add a disconnectSite store action that records a site disconnect in the connection store, and use it in DisconnectDialog.
-- Add product_card, onboarding, product_interstitial and connection_screen placements for registration failure events, and pass the tracking options through ConnectScreen.
-- Product checkout: Let callers set where checkout's Back button goes.
+- Add a disconnectSite store action that records a site disconnect in the connection store, and use it in DisconnectDialog. [#55911]
+- Add product_card, onboarding, product_interstitial and connection_screen placements for registration failure events, and pass the tracking options through ConnectScreen. [#56149]
+- Product checkout: Let callers set where checkout's Back button goes. [#56183]
 
 ## [2.23.2] - 2026-12-17
 ### Changed
@@ -1712,7 +1709,7 @@ This is an alpha version! The changes listed here are not final.
 - `Main` and `ConnectUser` components added.
 - `JetpackRestApiClient` API client added.
 
-[2.24.0-alpha]: https://github.com/Automattic/jetpack-connection-js/compare/v2.23.2...v2.24.0-alpha
+[2.24.0]: https://github.com/Automattic/jetpack-connection-js/compare/v2.23.2...v2.24.0
 [2.23.2]: https://github.com/Automattic/jetpack-connection-js/compare/v2.23.1...v2.23.2
 [2.23.1]: https://github.com/Automattic/jetpack-connection-js/compare/v2.23.0...v2.23.1
 [2.23.0]: https://github.com/Automattic/jetpack-connection-js/compare/v2.22.2...v2.23.0
