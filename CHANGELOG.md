@@ -2,6 +2,10 @@
 
 ### This is a list detailing changes for the Jetpack RNA Connection Component releases.
 
+## [2.24.1-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
 ## [2.24.0] - 2026-12-21
 ### Added
 - Add a disconnectSite store action that records a site disconnect in the connection store, and use it in DisconnectDialog. [#55911]
@@ -1709,6 +1713,7 @@
 - `Main` and `ConnectUser` components added.
 - `JetpackRestApiClient` API client added.
 
+[2.24.1-alpha]: https://github.com/Automattic/jetpack-connection-js/compare/v2.24.0...v2.24.1-alpha
 [2.24.0]: https://github.com/Automattic/jetpack-connection-js/compare/v2.23.2...v2.24.0
 [2.23.2]: https://github.com/Automattic/jetpack-connection-js/compare/v2.23.1...v2.23.2
 [2.23.1]: https://github.com/Automattic/jetpack-connection-js/compare/v2.23.0...v2.23.1
