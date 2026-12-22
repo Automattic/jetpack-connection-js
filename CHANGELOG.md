@@ -6,6 +6,9 @@
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Add the connect source for the notice about demoting the connection owner.
+
 ## [2.24.0] - 2026-12-21
 ### Added
 - Add a disconnectSite store action that records a site disconnect in the connection store, and use it in DisconnectDialog. [#55911]
